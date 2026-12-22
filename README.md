@@ -13,7 +13,7 @@ A simple and interactive Random Image Generator built using HTML, CSS, and JavaS
 
 # Preview Project
 
-
+![Random Image Generator Preview](./random%20image%20generator%20priview.png)
 
 # Technologies Used
 
