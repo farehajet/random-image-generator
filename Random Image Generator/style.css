@@ -1,0 +1,136 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #e0eafc, #cfdef3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 550px;
+}
+
+.image-card {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 30px;
+    border-radius: 28px;
+    box-shadow: 0 25px 60px rgba(35, 55, 90, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+.card-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #5268c8;
+    background: #edf0ff;
+    padding: 8px 15px;
+    border-radius: 30px;
+    margin-bottom: 15px;
+}
+
+.card-header h1 {
+    font-size: 30px;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.card-header p {
+    font-size: 14px;
+    color: #718096;
+}
+
+.image-wrapper {
+    width: 100%;
+    height: 320px;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #e9edf5;
+}
+
+.image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.image-wrapper:hover img {
+    transform: scale(1.06);
+}
+
+.card-footer {
+    text-align: center;
+    margin-top: 25px;
+}
+
+#generateBtn {
+    width: 100%;
+    padding: 17px 22px;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #5268e8, #7556d9);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    transition: all 0.3s ease;
+}
+
+#generateBtn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(82, 104, 232, 0.3);
+}
+
+#generateBtn:active {
+    transform: scale(0.98);
+}
+
+.arrow {
+    font-size: 20px;
+}
+
+.footer-text {
+    margin-top: 18px;
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 480px) {
+
+    .image-card {
+        padding: 20px;
+    }
+
+    .card-header h1 {
+        font-size: 24px;
+    }
+
+    .image-wrapper {
+        height: 250px;
+    }
+
+}
